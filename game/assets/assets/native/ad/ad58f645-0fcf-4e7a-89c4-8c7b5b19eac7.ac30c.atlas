@@ -1,0 +1,90 @@
+
+40014.png
+size: 140,226
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 0, 104
+  size: 65, 105
+  orig: 73, 106
+  offset: 0, 0
+  index: -1
+10
+  rotate: true
+  xy: 107, 96
+  size: 9, 31
+  orig: 12, 33
+  offset: 1, 1
+  index: -1
+11
+  rotate: true
+  xy: 0, 52
+  size: 50, 73
+  orig: 50, 73
+  offset: 0, 0
+  index: -1
+12
+  rotate: false
+  xy: 70, 0
+  size: 56, 50
+  orig: 56, 52
+  offset: 0, 1
+  index: -1
+13
+  rotate: false
+  xy: 0, 9
+  size: 68, 41
+  orig: 68, 42
+  offset: 0, 1
+  index: -1
+4
+  rotate: true
+  xy: 102, 52
+  size: 42, 38
+  orig: 42, 39
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 107, 144
+  size: 25, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 107, 117
+  size: 25, 32
+  orig: 26, 32
+  offset: 1, 0
+  index: -1
+7
+  rotate: false
+  xy: 75, 79
+  size: 25, 23
+  orig: 28, 25
+  offset: 2, 1
+  index: -1
+8
+  rotate: false
+  xy: 75, 54
+  size: 25, 23
+  orig: 28, 26
+  offset: 1, 1
+  index: -1
+9
+  rotate: true
+  xy: 107, 107
+  size: 8, 32
+  orig: 10, 35
+  offset: 1, 1
+  index: -1
+y
+  rotate: false
+  xy: 0, 171
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

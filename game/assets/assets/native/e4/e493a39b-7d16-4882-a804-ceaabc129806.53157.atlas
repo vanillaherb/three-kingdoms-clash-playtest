@@ -1,0 +1,76 @@
+
+Ivbu_skill1_bullet.png
+size: 235,518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 100, 265
+  size: 44, 253
+  orig: 102, 302
+  offset: 26, 23
+  index: -1
+10
+  rotate: false
+  xy: 51, 265
+  size: 47, 253
+  orig: 102, 302
+  offset: 25, 23
+  index: -1
+2
+  rotate: false
+  xy: 192, 255
+  size: 43, 263
+  orig: 102, 302
+  offset: 27, 23
+  index: -1
+3
+  rotate: false
+  xy: 146, 265
+  size: 44, 253
+  orig: 102, 302
+  offset: 27, 23
+  index: -1
+4
+  rotate: false
+  xy: 147, 10
+  size: 42, 253
+  orig: 102, 302
+  offset: 29, 23
+  index: -1
+5
+  rotate: false
+  xy: 191, 0
+  size: 42, 253
+  orig: 102, 302
+  offset: 29, 23
+  index: -1
+6
+  rotate: false
+  xy: 99, 10
+  size: 46, 253
+  orig: 102, 302
+  offset: 29, 23
+  index: -1
+7
+  rotate: false
+  xy: 0, 265
+  size: 49, 253
+  orig: 102, 302
+  offset: 25, 23
+  index: -1
+8
+  rotate: false
+  xy: 0, 10
+  size: 48, 253
+  orig: 102, 302
+  offset: 25, 23
+  index: -1
+9
+  rotate: false
+  xy: 50, 10
+  size: 47, 253
+  orig: 102, 302
+  offset: 25, 23
+  index: -1

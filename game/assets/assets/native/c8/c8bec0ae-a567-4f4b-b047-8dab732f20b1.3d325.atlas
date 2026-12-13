@@ -1,0 +1,90 @@
+
+100019.png
+size: 556,87
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 329, 1
+  size: 44, 26
+  orig: 46, 28
+  offset: 1, 1
+  index: -1
+arm2
+  rotate: false
+  xy: 375, 1
+  size: 37, 29
+  orig: 39, 31
+  offset: 1, 1
+  index: -1
+armor1
+  rotate: true
+  xy: 508, 41
+  size: 46, 37
+  orig: 49, 39
+  offset: 2, 1
+  index: -1
+armor2
+  rotate: false
+  xy: 510, 2
+  size: 46, 37
+  orig: 49, 39
+  offset: 1, 1
+  index: -1
+body
+  rotate: true
+  xy: 172, 1
+  size: 86, 81
+  orig: 86, 89
+  offset: 0, 8
+  index: -1
+head
+  rotate: true
+  xy: 255, 13
+  size: 74, 72
+  orig: 83, 74
+  offset: 8, 1
+  index: -1
+leg1
+  rotate: true
+  xy: 414, 14
+  size: 16, 45
+  orig: 16, 47
+  offset: 0, 1
+  index: -1
+leg2
+  rotate: true
+  xy: 461, 16
+  size: 14, 47
+  orig: 14, 47
+  offset: 0, 0
+  index: -1
+pidai
+  rotate: true
+  xy: 329, 29
+  size: 58, 37
+  orig: 60, 39
+  offset: 1, 1
+  index: -1
+weapon1
+  rotate: false
+  xy: 0, 0
+  size: 84, 87
+  orig: 87, 89
+  offset: 2, 1
+  index: -1
+weapon2
+  rotate: false
+  xy: 86, 0
+  size: 84, 87
+  orig: 87, 89
+  offset: 1, 1
+  index: -1
+yz
+  rotate: false
+  xy: 368, 32
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

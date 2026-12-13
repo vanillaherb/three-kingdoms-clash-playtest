@@ -1,0 +1,83 @@
+
+10012.png
+size: 140,241
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 77, 55
+  size: 69, 52
+  orig: 69, 53
+  offset: 0, 1
+  index: -1
+10
+  rotate: true
+  xy: 0, 80
+  size: 51, 75
+  orig: 51, 75
+  offset: 0, 0
+  index: -1
+11
+  rotate: true
+  xy: 0, 133
+  size: 51, 78
+  orig: 51, 78
+  offset: 0, 0
+  index: -1
+12
+  rotate: false
+  xy: 0, 31
+  size: 74, 47
+  orig: 74, 47
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 80, 126
+  size: 59, 58
+  orig: 59, 59
+  offset: 0, 1
+  index: -1
+5
+  rotate: false
+  xy: 76, 3
+  size: 51, 50
+  orig: 52, 50
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 0, 3
+  size: 26, 34
+  orig: 26, 36
+  offset: 0, 2
+  index: -1
+7
+  rotate: true
+  xy: 36, 0
+  size: 29, 30
+  orig: 31, 30
+  offset: 1, 0
+  index: -1
+8
+  rotate: false
+  xy: 131, 93
+  size: 9, 31
+  orig: 11, 34
+  offset: 1, 1
+  index: -1
+9
+  rotate: false
+  xy: 131, 60
+  size: 9, 31
+  orig: 11, 33
+  offset: 1, 1
+  index: -1
+y
+  rotate: false
+  xy: 0, 186
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

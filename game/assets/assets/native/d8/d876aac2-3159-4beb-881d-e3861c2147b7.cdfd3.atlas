@@ -1,0 +1,270 @@
+
+40012.png
+size: 2019,1844
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuge_00000
+  rotate: true
+  xy: 1717, 269
+  size: 322, 286
+  orig: 552, 532
+  offset: 86, 67
+  index: -1
+zhuge_00001
+  rotate: true
+  xy: 1704, 593
+  size: 367, 315
+  orig: 552, 532
+  offset: 79, 160
+  index: -1
+zhuge_00007
+  rotate: false
+  xy: 962, 1412
+  size: 479, 432
+  orig: 552, 532
+  offset: 45, 52
+  index: -1
+zhuge_00008
+  rotate: true
+  xy: 1282, 12
+  size: 472, 433
+  orig: 552, 532
+  offset: 45, 58
+  index: -1
+zhuge_00009
+  rotate: false
+  xy: 0, 961
+  size: 473, 443
+  orig: 552, 532
+  offset: 43, 52
+  index: -1
+zhuge_00010
+  rotate: true
+  xy: 0, 1
+  size: 476, 433
+  orig: 552, 532
+  offset: 43, 61
+  index: -1
+zhuge_00011
+  rotate: false
+  xy: 484, 1407
+  size: 476, 437
+  orig: 552, 532
+  offset: 45, 58
+  index: -1
+zhuge_00012
+  rotate: false
+  xy: 0, 1406
+  size: 482, 438
+  orig: 552, 532
+  offset: 44, 58
+  index: -1
+zhuge_00015
+  rotate: true
+  xy: 962, 961
+  size: 449, 431
+  orig: 552, 532
+  offset: 72, 56
+  index: -1
+zhuge_00016
+  rotate: true
+  xy: 1395, 962
+  size: 448, 436
+  orig: 552, 532
+  offset: 64, 59
+  index: -1
+zhuge_00019
+  rotate: true
+  xy: 861, 9
+  size: 473, 419
+  orig: 552, 532
+  offset: 44, 52
+  index: -1
+zhuge_00021
+  rotate: true
+  xy: 842, 484
+  size: 475, 427
+  orig: 552, 532
+  offset: 46, 49
+  index: -1
+zhuge_00022
+  rotate: false
+  xy: 1443, 1418
+  size: 480, 426
+  orig: 552, 532
+  offset: 50, 54
+  index: -1
+zhuge_00026
+  rotate: true
+  xy: 484, 961
+  size: 444, 439
+  orig: 552, 532
+  offset: 72, 49
+  index: -1
+zhuge_00029
+  rotate: true
+  xy: 0, 479
+  size: 480, 432
+  orig: 552, 532
+  offset: 41, 48
+  index: -1
+zhuge_00030
+  rotate: true
+  xy: 434, 480
+  size: 479, 406
+  orig: 552, 532
+  offset: 42, 48
+  index: -1
+zhuge_00031
+  rotate: true
+  xy: 435, 0
+  size: 478, 424
+  orig: 552, 532
+  offset: 43, 47
+  index: -1
+zhuge_00032
+  rotate: true
+  xy: 1271, 486
+  size: 473, 431
+  orig: 552, 532
+  offset: 43, 48
+  index: -1
+
+400122.png
+size: 1866,1682
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuge_00002
+  rotate: false
+  xy: 0, 1334
+  size: 412, 348
+  orig: 552, 532
+  offset: 76, 64
+  index: -1
+zhuge_00003
+  rotate: false
+  xy: 414, 1305
+  size: 447, 377
+  orig: 552, 532
+  offset: 63, 60
+  index: -1
+zhuge_00004
+  rotate: false
+  xy: 1329, 1282
+  size: 460, 400
+  orig: 552, 532
+  offset: 57, 57
+  index: -1
+zhuge_00005
+  rotate: false
+  xy: 1396, 861
+  size: 470, 419
+  orig: 552, 532
+  offset: 45, 52
+  index: -1
+zhuge_00006
+  rotate: false
+  xy: 902, 441
+  size: 469, 420
+  orig: 552, 532
+  offset: 45, 58
+  index: -1
+zhuge_00013
+  rotate: false
+  xy: 455, 870
+  size: 469, 413
+  orig: 552, 532
+  offset: 54, 73
+  index: -1
+zhuge_00014
+  rotate: false
+  xy: 439, 449
+  size: 461, 419
+  orig: 552, 532
+  offset: 61, 61
+  index: -1
+zhuge_00018
+  rotate: false
+  xy: 863, 1285
+  size: 464, 397
+  orig: 552, 532
+  offset: 57, 52
+  index: -1
+zhuge_00020
+  rotate: false
+  xy: 890, 9
+  size: 468, 430
+  orig: 552, 532
+  offset: 43, 49
+  index: -1
+zhuge_00023
+  rotate: false
+  xy: 0, 892
+  size: 453, 411
+  orig: 552, 532
+  offset: 67, 71
+  index: -1
+zhuge_00024
+  rotate: false
+  xy: 0, 33
+  size: 430, 428
+  orig: 552, 532
+  offset: 67, 65
+  index: -1
+zhuge_00025
+  rotate: true
+  xy: 0, 463
+  size: 427, 437
+  orig: 552, 532
+  offset: 79, 57
+  index: -1
+zhuge_00027
+  rotate: false
+  xy: 1360, 0
+  size: 464, 431
+  orig: 552, 532
+  offset: 57, 48
+  index: -1
+zhuge_00028
+  rotate: false
+  xy: 926, 863
+  size: 468, 417
+  orig: 552, 532
+  offset: 48, 48
+  index: -1
+zhuge_00033
+  rotate: false
+  xy: 1373, 433
+  size: 468, 426
+  orig: 552, 532
+  offset: 52, 68
+  index: -1
+zhuge_00034
+  rotate: false
+  xy: 432, 20
+  size: 456, 427
+  orig: 552, 532
+  offset: 56, 70
+  index: -1
+
+400123.png
+size: 871,459
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuge_00017
+  rotate: true
+  xy: 439, 2
+  size: 457, 432
+  orig: 552, 532
+  offset: 62, 52
+  index: -1
+zhuge_00035
+  rotate: true
+  xy: 0, 0
+  size: 459, 437
+  orig: 552, 532
+  offset: 62, 58
+  index: -1

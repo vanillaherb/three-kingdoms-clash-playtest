@@ -1,0 +1,27 @@
+
+eqbox1.png
+size: 627,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 422, 43
+  size: 273, 205
+  orig: 273, 205
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 0, 0
+  size: 316, 228
+  orig: 316, 228
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 230, 12
+  size: 304, 190
+  orig: 304, 191
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,83 @@
+
+90011.png
+size: 215,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 140, 85
+  size: 63, 75
+  orig: 63, 75
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 26, 0
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 116, 29
+  size: 56, 54
+  orig: 56, 54
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 174, 38
+  size: 45, 39
+  orig: 45, 39
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 116, 0
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 174, 6
+  size: 30, 32
+  orig: 30, 32
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 52, 4
+  size: 8, 33
+  orig: 11, 35
+  offset: 2, 1
+  index: -1
+7
+  rotate: true
+  xy: 52, 14
+  size: 9, 35
+  orig: 11, 37
+  offset: 1, 1
+  index: -1
+8
+  rotate: true
+  xy: 0, 25
+  size: 66, 114
+  orig: 66, 114
+  offset: 0, 0
+  index: -1
+9
+  rotate: false
+  xy: 0, 0
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+y
+  rotate: false
+  xy: 0, 93
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

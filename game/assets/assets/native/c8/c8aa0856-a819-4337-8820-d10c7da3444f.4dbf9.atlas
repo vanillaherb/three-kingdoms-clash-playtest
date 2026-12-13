@@ -1,0 +1,90 @@
+
+40013.png
+size: 210,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 57, 60
+  size: 60, 88
+  orig: 61, 99
+  offset: 0, 11
+  index: -1
+10
+  rotate: true
+  xy: 119, 69
+  size: 9, 31
+  orig: 12, 33
+  offset: 1, 1
+  index: -1
+11
+  rotate: true
+  xy: 109, 9
+  size: 49, 74
+  orig: 49, 74
+  offset: 0, 0
+  index: -1
+12
+  rotate: true
+  xy: 57, 2
+  size: 56, 50
+  orig: 56, 52
+  offset: 0, 1
+  index: -1
+13
+  rotate: true
+  xy: 119, 80
+  size: 68, 39
+  orig: 68, 39
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 160, 106
+  size: 42, 38
+  orig: 42, 39
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 160, 72
+  size: 25, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 185, 38
+  size: 25, 32
+  orig: 26, 32
+  offset: 1, 0
+  index: -1
+7
+  rotate: true
+  xy: 187, 79
+  size: 25, 23
+  orig: 28, 25
+  offset: 2, 1
+  index: -1
+8
+  rotate: true
+  xy: 185, 11
+  size: 25, 23
+  orig: 28, 26
+  offset: 1, 1
+  index: -1
+9
+  rotate: true
+  xy: 0, 0
+  size: 8, 32
+  orig: 10, 35
+  offset: 1, 1
+  index: -1
+y
+  rotate: true
+  xy: 0, 10
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

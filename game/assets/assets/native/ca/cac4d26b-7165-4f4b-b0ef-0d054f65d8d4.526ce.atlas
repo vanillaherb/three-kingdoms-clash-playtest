@@ -1,0 +1,76 @@
+
+10013.png
+size: 109,259
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 57, 79
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 57, 125
+  size: 52, 73
+  orig: 52, 76
+  offset: 0, 3
+  index: -1
+11
+  rotate: true
+  xy: 0, 5
+  size: 53, 73
+  orig: 53, 73
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 0, 200
+  size: 59, 58
+  orig: 59, 59
+  offset: 0, 1
+  index: -1
+5
+  rotate: true
+  xy: 60, 211
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 75, 11
+  size: 26, 34
+  orig: 26, 36
+  offset: 0, 2
+  index: -1
+7
+  rotate: false
+  xy: 75, 47
+  size: 29, 30
+  orig: 31, 30
+  offset: 1, 0
+  index: -1
+8
+  rotate: true
+  xy: 60, 200
+  size: 9, 31
+  orig: 11, 34
+  offset: 1, 1
+  index: -1
+9
+  rotate: true
+  xy: 75, 0
+  size: 9, 31
+  orig: 11, 33
+  offset: 1, 1
+  index: -1
+y
+  rotate: true
+  xy: 0, 60
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+40011.png
+size: 188,143
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 0, 9
+  size: 79, 77
+  orig: 79, 78
+  offset: 0, 1
+  index: -1
+10
+  rotate: true
+  xy: 132, 60
+  size: 9, 31
+  orig: 12, 33
+  offset: 1, 1
+  index: -1
+11
+  rotate: false
+  xy: 140, 71
+  size: 48, 72
+  orig: 48, 72
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 161, 31
+  size: 25, 27
+  orig: 25, 27
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 161, 3
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 81, 43
+  size: 43, 39
+  orig: 43, 41
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 81, 9
+  size: 25, 32
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 122, 27
+  size: 25, 37
+  orig: 27, 40
+  offset: 1, 2
+  index: -1
+7
+  rotate: false
+  xy: 108, 2
+  size: 25, 23
+  orig: 28, 25
+  offset: 2, 1
+  index: -1
+8
+  rotate: true
+  xy: 135, 0
+  size: 25, 23
+  orig: 28, 26
+  offset: 1, 1
+  index: -1
+9
+  rotate: false
+  xy: 122, 54
+  size: 8, 32
+  orig: 10, 35
+  offset: 1, 1
+  index: -1
+y
+  rotate: false
+  xy: 0, 88
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

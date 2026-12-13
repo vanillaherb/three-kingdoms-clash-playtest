@@ -1,0 +1,76 @@
+
+20012.png
+size: 215,149
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 124, 16
+  size: 18, 27
+  orig: 20, 29
+  offset: 1, 1
+  index: -1
+arm2
+  rotate: false
+  xy: 144, 18
+  size: 18, 25
+  orig: 20, 27
+  offset: 1, 1
+  index: -1
+armor1
+  rotate: false
+  xy: 0, 0
+  size: 36, 31
+  orig: 36, 31
+  offset: 0, 0
+  index: -1
+armor2
+  rotate: false
+  xy: 38, 4
+  size: 35, 27
+  orig: 35, 27
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 75, 1
+  size: 47, 42
+  orig: 47, 42
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 0, 33
+  size: 66, 116
+  orig: 66, 116
+  offset: 0, 0
+  index: -1
+leg1
+  rotate: true
+  xy: 124, 1
+  size: 13, 33
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: true
+  xy: 159, 3
+  size: 13, 31
+  orig: 14, 32
+  offset: 0, 1
+  index: -1
+weapon
+  rotate: true
+  xy: 68, 45
+  size: 47, 147
+  orig: 47, 147
+  offset: 0, 0
+  index: -1
+y
+  rotate: false
+  xy: 68, 94
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

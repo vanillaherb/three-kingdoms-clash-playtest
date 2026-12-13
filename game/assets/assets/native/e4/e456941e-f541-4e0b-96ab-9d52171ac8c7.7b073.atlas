@@ -1,0 +1,778 @@
+
+BOSS_lvbu.png
+size: 2046,2026
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 92, 2002
+  size: 24, 51
+  orig: 27, 53
+  offset: 1, 1
+  index: -1
+2
+  rotate: true
+  xy: 217, 1994
+  size: 32, 49
+  orig: 34, 51
+  offset: 1, 1
+  index: -1
+21/i
+  rotate: true
+  xy: 0, 1815
+  size: 107, 300
+  orig: 606, 1030
+  offset: 275, 260
+  index: -1
+22/31
+  rotate: true
+  xy: 1487, 1886
+  size: 88, 164
+  orig: 752, 502
+  offset: 644, 336
+  index: -1
+22/32
+  rotate: true
+  xy: 92, 1924
+  size: 68, 210
+  orig: 752, 502
+  offset: 661, 233
+  index: -1
+22/33
+  rotate: true
+  xy: 989, 1765
+  size: 124, 290
+  orig: 752, 502
+  offset: 612, 163
+  index: -1
+3
+  rotate: true
+  xy: 763, 1976
+  size: 50, 448
+  orig: 50, 448
+  offset: 0, 0
+  index: -1
+33/01
+  rotate: true
+  xy: 552, 1789
+  size: 102, 435
+  orig: 722, 1174
+  offset: 188, 722
+  index: -1
+33/02
+  rotate: true
+  xy: 631, 1893
+  size: 81, 439
+  orig: 722, 1174
+  offset: 255, 376
+  index: -1
+33/03
+  rotate: true
+  xy: 1072, 1891
+  size: 83, 413
+  orig: 722, 1174
+  offset: 277, 179
+  index: -1
+33/04
+  rotate: true
+  xy: 436, 1598
+  size: 189, 489
+  orig: 722, 1174
+  offset: 229, 91
+  index: -1
+33/05
+  rotate: true
+  xy: 0, 1620
+  size: 171, 434
+  orig: 722, 1174
+  offset: 239, 146
+  index: -1
+33/06
+  rotate: true
+  xy: 998, 1
+  size: 269, 500
+  orig: 722, 1174
+  offset: 192, 80
+  index: -1
+33/11
+  rotate: true
+  xy: 494, 272
+  size: 240, 500
+  orig: 722, 1174
+  offset: 228, 80
+  index: -1
+33/17
+  rotate: true
+  xy: 492, 1319
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/18
+  rotate: true
+  xy: 0, 1082
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/19
+  rotate: true
+  xy: 499, 988
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/20
+  rotate: true
+  xy: 998, 988
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/21
+  rotate: true
+  xy: 1497, 988
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/22
+  rotate: true
+  xy: 0, 845
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/23
+  rotate: true
+  xy: 1500, 0
+  size: 270, 497
+  orig: 722, 1174
+  offset: 198, 83
+  index: -1
+33/27
+  rotate: true
+  xy: 0, 28
+  size: 242, 497
+  orig: 722, 1174
+  offset: 226, 83
+  index: -1
+33/28
+  rotate: true
+  xy: 499, 751
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/29
+  rotate: true
+  xy: 499, 25
+  size: 245, 497
+  orig: 722, 1174
+  offset: 223, 83
+  index: -1
+33/30
+  rotate: true
+  xy: 996, 272
+  size: 240, 497
+  orig: 722, 1174
+  offset: 228, 83
+  index: -1
+33/31
+  rotate: true
+  xy: 1495, 272
+  size: 240, 497
+  orig: 722, 1174
+  offset: 228, 83
+  index: -1
+33/32
+  rotate: true
+  xy: 998, 751
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/33
+  rotate: true
+  xy: 1497, 751
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/34
+  rotate: true
+  xy: 0, 608
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/35
+  rotate: true
+  xy: 499, 514
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/36
+  rotate: true
+  xy: 998, 514
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/37
+  rotate: true
+  xy: 1497, 514
+  size: 235, 497
+  orig: 722, 1174
+  offset: 233, 83
+  index: -1
+33/38
+  rotate: true
+  xy: 0, 371
+  size: 235, 492
+  orig: 722, 1174
+  offset: 233, 88
+  index: -1
+33/39
+  rotate: true
+  xy: 0, 1368
+  size: 228, 490
+  orig: 722, 1174
+  offset: 240, 90
+  index: -1
+33/40
+  rotate: true
+  xy: 1343, 1452
+  size: 226, 481
+  orig: 722, 1174
+  offset: 241, 99
+  index: -1
+33/41
+  rotate: true
+  xy: 991, 1225
+  size: 225, 1021
+  orig: 722, 1174
+  offset: 242, 112
+  index: -1
+4
+  rotate: true
+  xy: 1213, 1976
+  size: 50, 448
+  orig: 50, 448
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 0, 1934
+  size: 73, 90
+  orig: 73, 90
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 505, 1986
+  size: 78, 40
+  orig: 81, 42
+  offset: 1, 1
+  index: -1
+7
+  rotate: false
+  xy: 312, 1991
+  size: 52, 35
+  orig: 54, 37
+  offset: 1, 1
+  index: -1
+arm1
+  rotate: false
+  xy: 1755, 1964
+  size: 69, 62
+  orig: 71, 64
+  offset: 1, 1
+  index: -1
+arm2
+  rotate: false
+  xy: 1826, 1964
+  size: 71, 62
+  orig: 73, 64
+  offset: 1, 1
+  index: -1
+armor1
+  rotate: true
+  xy: 1766, 1857
+  size: 105, 110
+  orig: 107, 127
+  offset: 1, 1
+  index: -1
+armor2
+  rotate: true
+  xy: 1653, 1858
+  size: 104, 111
+  orig: 106, 128
+  offset: 1, 1
+  index: -1
+belt
+  rotate: false
+  xy: 405, 1988
+  size: 98, 38
+  orig: 100, 40
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 302, 1801
+  size: 122, 112
+  orig: 122, 112
+  offset: 0, 0
+  index: -1
+cloak
+  rotate: false
+  xy: 927, 1556
+  size: 414, 197
+  orig: 414, 197
+  offset: 0, 0
+  index: -1
+foot1
+  rotate: false
+  xy: 145, 1995
+  size: 31, 31
+  orig: 33, 33
+  offset: 1, 1
+  index: -1
+foot2
+  rotate: false
+  xy: 268, 1994
+  size: 42, 32
+  orig: 44, 34
+  offset: 1, 1
+  index: -1
+gg
+  rotate: true
+  xy: 1281, 1755
+  size: 129, 231
+  orig: 138, 257
+  offset: 5, 14
+  index: -1
+hand1
+  rotate: false
+  xy: 178, 1995
+  size: 37, 31
+  orig: 39, 33
+  offset: 1, 1
+  index: -1
+hand2
+  rotate: false
+  xy: 366, 1991
+  size: 37, 35
+  orig: 39, 37
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 1878, 1849
+  size: 107, 131
+  orig: 108, 131
+  offset: 1, 0
+  index: -1
+honyj
+  rotate: false
+  xy: 0, 2010
+  size: 44, 16
+  orig: 45, 17
+  offset: 1, 0
+  index: -1
+hubi1
+  rotate: false
+  xy: 585, 1981
+  size: 48, 45
+  orig: 50, 47
+  offset: 1, 1
+  index: -1
+hubi2
+  rotate: false
+  xy: 635, 1979
+  size: 52, 47
+  orig: 54, 49
+  offset: 1, 1
+  index: -1
+hyj
+  rotate: false
+  xy: 46, 2009
+  size: 44, 17
+  orig: 45, 17
+  offset: 1, 0
+  index: -1
+leg11
+  rotate: false
+  xy: 1899, 1958
+  size: 72, 68
+  orig: 74, 70
+  offset: 1, 1
+  index: -1
+leg12
+  rotate: false
+  xy: 1973, 1958
+  size: 73, 68
+  orig: 75, 70
+  offset: 1, 1
+  index: -1
+leg21
+  rotate: false
+  xy: 1663, 1970
+  size: 90, 56
+  orig: 92, 58
+  offset: 1, 1
+  index: -1
+leg22
+  rotate: true
+  xy: 689, 1978
+  size: 48, 72
+  orig: 50, 75
+  offset: 1, 2
+  index: -1
+mj
+  rotate: false
+  xy: 426, 1793
+  size: 124, 120
+  orig: 124, 123
+  offset: 0, 3
+  index: -1
+shadow
+  rotate: false
+  xy: 304, 1915
+  size: 325, 64
+  orig: 327, 66
+  offset: 1, 1
+  index: -1
+weapon
+  rotate: false
+  xy: 1514, 1680
+  size: 523, 167
+  orig: 528, 171
+  offset: 4, 3
+  index: -1
+
+BOSS_lvbu2.png
+size: 2033,1864
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+22/34
+  rotate: false
+  xy: 1558, 1208
+  size: 475, 367
+  orig: 752, 502
+  offset: 261, 31
+  index: -1
+22/35
+  rotate: false
+  xy: 475, 149
+  size: 723, 384
+  orig: 752, 502
+  offset: 12, 8
+  index: -1
+22/36
+  rotate: false
+  xy: 0, 577
+  size: 671, 343
+  orig: 752, 502
+  offset: 30, 17
+  index: -1
+22/37
+  rotate: false
+  xy: 673, 535
+  size: 666, 344
+  orig: 752, 502
+  offset: 35, 21
+  index: -1
+22/38
+  rotate: false
+  xy: 0, 1304
+  size: 555, 287
+  orig: 752, 502
+  offset: 39, 28
+  index: -1
+33/07
+  rotate: true
+  xy: 502, 922
+  size: 354, 510
+  orig: 722, 1174
+  offset: 154, 70
+  index: -1
+33/10
+  rotate: true
+  xy: 1200, 0
+  size: 423, 477
+  orig: 722, 1174
+  offset: 113, 103
+  index: -1
+33/12
+  rotate: true
+  xy: 1497, 1577
+  size: 287, 500
+  orig: 722, 1174
+  offset: 181, 80
+  index: -1
+33/13
+  rotate: true
+  xy: 557, 1278
+  size: 312, 500
+  orig: 722, 1174
+  offset: 168, 80
+  index: -1
+33/14
+  rotate: true
+  xy: 0, 965
+  size: 337, 500
+  orig: 722, 1174
+  offset: 148, 80
+  index: -1
+33/15
+  rotate: true
+  xy: 1014, 881
+  size: 358, 500
+  orig: 722, 1174
+  offset: 140, 80
+  index: -1
+33/16
+  rotate: true
+  xy: 1059, 1241
+  size: 334, 497
+  orig: 722, 1174
+  offset: 134, 83
+  index: -1
+33/24
+  rotate: true
+  xy: 998, 1592
+  size: 272, 497
+  orig: 722, 1174
+  offset: 196, 83
+  index: -1
+33/25
+  rotate: true
+  xy: 0, 1593
+  size: 271, 497
+  orig: 722, 1174
+  offset: 197, 83
+  index: -1
+33/26
+  rotate: true
+  xy: 499, 1593
+  size: 271, 497
+  orig: 722, 1174
+  offset: 197, 83
+  index: -1
+33/42
+  rotate: true
+  xy: 1341, 425
+  size: 384, 537
+  orig: 722, 1174
+  offset: 154, 130
+  index: -1
+33/8
+  rotate: true
+  xy: 1516, 811
+  size: 395, 506
+  orig: 722, 1174
+  offset: 129, 74
+  index: -1
+33/9
+  rotate: true
+  xy: 0, 173
+  size: 402, 473
+  orig: 722, 1174
+  offset: 125, 107
+  index: -1
+
+BOSS_lvbu3.png
+size: 1655,1720
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+33/44
+  rotate: false
+  xy: 967, 44
+  size: 688, 979
+  orig: 722, 1174
+  offset: 17, 92
+  index: -1
+33/45
+  rotate: false
+  xy: 0, 704
+  size: 689, 1016
+  orig: 722, 1174
+  offset: 16, 85
+  index: -1
+33/46
+  rotate: true
+  xy: 0, 0
+  size: 702, 965
+  orig: 722, 1174
+  offset: 10, 94
+  index: -1
+33/47
+  rotate: true
+  xy: 691, 1025
+  size: 695, 909
+  orig: 722, 1174
+  offset: 17, 90
+  index: -1
+
+BOSS_lvbu4.png
+size: 2015,1853
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+21/a
+  rotate: false
+  xy: 0, 0
+  size: 534, 882
+  orig: 606, 1030
+  offset: 36, 101
+  index: -1
+21/d
+  rotate: false
+  xy: 536, 31
+  size: 534, 851
+  orig: 606, 1030
+  offset: 36, 8
+  index: -1
+21/e
+  rotate: false
+  xy: 1072, 103
+  size: 495, 833
+  orig: 606, 1030
+  offset: 54, 10
+  index: -1
+21/h
+  rotate: false
+  xy: 1569, 346
+  size: 444, 759
+  orig: 606, 1030
+  offset: 83, 57
+  index: -1
+33/43
+  rotate: false
+  xy: 0, 884
+  size: 670, 969
+  orig: 722, 1174
+  offset: 15, 68
+  index: -1
+33/48
+  rotate: false
+  xy: 672, 938
+  size: 671, 915
+  orig: 722, 1174
+  offset: 41, 85
+  index: -1
+33/49
+  rotate: false
+  xy: 1345, 1107
+  size: 670, 746
+  orig: 722, 1174
+  offset: 42, 90
+  index: -1
+
+BOSS_lvbu5.png
+size: 1939,1564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+21/b
+  rotate: true
+  xy: 528, 5
+  size: 534, 816
+  orig: 606, 1030
+  offset: 36, 106
+  index: -1
+21/f
+  rotate: true
+  xy: 527, 1069
+  size: 495, 815
+  orig: 606, 1030
+  offset: 54, 28
+  index: -1
+21/g
+  rotate: true
+  xy: 0, 572
+  size: 495, 785
+  orig: 606, 1030
+  offset: 54, 58
+  index: -1
+33/53
+  rotate: false
+  xy: 1346, 0
+  size: 593, 539
+  orig: 722, 1174
+  offset: 83, 95
+  index: -1
+33/54
+  rotate: true
+  xy: 787, 541
+  size: 526, 527
+  orig: 722, 1174
+  offset: 92, 107
+  index: -1
+33/55
+  rotate: false
+  xy: 1316, 541
+  size: 526, 526
+  orig: 722, 1174
+  offset: 92, 108
+  index: -1
+33/56
+  rotate: false
+  xy: 0, 44
+  size: 526, 526
+  orig: 722, 1174
+  offset: 92, 108
+  index: -1
+33/57
+  rotate: true
+  xy: 1344, 1069
+  size: 495, 525
+  orig: 722, 1174
+  offset: 123, 109
+  index: -1
+33/58
+  rotate: true
+  xy: 0, 1071
+  size: 493, 525
+  orig: 722, 1174
+  offset: 124, 109
+  index: -1
+
+BOSS_lvbu6.png
+size: 1352,1211
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+21/c
+  rotate: true
+  xy: 0, 50
+  size: 534, 809
+  orig: 606, 1030
+  offset: 36, 70
+  index: -1
+33/50
+  rotate: true
+  xy: 0, 586
+  size: 625, 739
+  orig: 722, 1174
+  offset: 54, 88
+  index: -1
+33/51
+  rotate: true
+  xy: 741, 596
+  size: 615, 546
+  orig: 722, 1174
+  offset: 61, 88
+  index: -1
+33/52
+  rotate: true
+  xy: 811, 0
+  size: 594, 541
+  orig: 722, 1174
+  offset: 82, 93
+  index: -1

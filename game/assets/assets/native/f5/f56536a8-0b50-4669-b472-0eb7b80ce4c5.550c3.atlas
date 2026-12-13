@@ -1,0 +1,48 @@
+
+20014.png
+size: 241,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1
+  rotate: false
+  xy: 103, 58
+  size: 40, 48
+  orig: 40, 48
+  offset: 0, 0
+  index: -1
+arm2
+  rotate: false
+  xy: 145, 64
+  size: 47, 42
+  orig: 47, 42
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 147, 0
+  size: 57, 62
+  orig: 57, 62
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 0, 58
+  size: 101, 105
+  orig: 101, 107
+  offset: 0, 2
+  index: -1
+weapon
+  rotate: true
+  xy: 0, 9
+  size: 47, 145
+  orig: 47, 145
+  offset: 0, 0
+  index: -1
+y
+  rotate: false
+  xy: 103, 108
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

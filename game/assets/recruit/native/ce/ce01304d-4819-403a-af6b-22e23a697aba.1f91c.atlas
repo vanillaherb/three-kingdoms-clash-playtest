@@ -1,0 +1,381 @@
+
+guang1.png
+size: 2034,1967
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiangzi_00019
+  rotate: false
+  xy: 525, 148
+  size: 412, 383
+  orig: 722, 1302
+  offset: 150, 257
+  index: -1
+xiangzi_00020
+  rotate: false
+  xy: 939, 37
+  size: 412, 383
+  orig: 722, 1302
+  offset: 150, 257
+  index: -1
+xiangzi_00043
+  rotate: true
+  xy: 1353, 0
+  size: 420, 569
+  orig: 722, 1302
+  offset: 166, 329
+  index: -1
+xiangzi_00044
+  rotate: true
+  xy: 1227, 422
+  size: 343, 520
+  orig: 722, 1302
+  offset: 191, 364
+  index: -1
+xiangzi_00045
+  rotate: true
+  xy: 0, 208
+  size: 356, 523
+  orig: 722, 1302
+  offset: 191, 361
+  index: -1
+xiangzi_00046
+  rotate: true
+  xy: 1490, 767
+  size: 317, 497
+  orig: 722, 1302
+  offset: 235, 378
+  index: -1
+xiangzi_00047
+  rotate: true
+  xy: 728, 533
+  size: 325, 497
+  orig: 722, 1302
+  offset: 234, 378
+  index: -1
+xiangzi_00048
+  rotate: false
+  xy: 0, 1497
+  size: 331, 244
+  orig: 722, 1302
+  offset: 235, 377
+  index: -1
+xiangzi_00049
+  rotate: false
+  xy: 333, 1489
+  size: 338, 247
+  orig: 722, 1302
+  offset: 235, 374
+  index: -1
+xiangzi_00050
+  rotate: false
+  xy: 673, 1485
+  size: 343, 248
+  orig: 722, 1302
+  offset: 235, 373
+  index: -1
+xiangzi_00051
+  rotate: false
+  xy: 1018, 1476
+  size: 349, 255
+  orig: 722, 1302
+  offset: 236, 365
+  index: -1
+xiangzi_00052
+  rotate: false
+  xy: 1369, 1466
+  size: 354, 262
+  orig: 722, 1302
+  offset: 236, 358
+  index: -1
+xiangzi_00053
+  rotate: false
+  xy: 0, 1219
+  size: 364, 268
+  orig: 722, 1302
+  offset: 233, 352
+  index: -1
+xiangzi_00054
+  rotate: false
+  xy: 366, 1210
+  size: 372, 273
+  orig: 722, 1302
+  offset: 231, 347
+  index: -1
+xiangzi_00055
+  rotate: false
+  xy: 740, 1194
+  size: 380, 280
+  orig: 722, 1302
+  offset: 229, 340
+  index: -1
+xiangzi_00056
+  rotate: false
+  xy: 1122, 1177
+  size: 387, 287
+  orig: 722, 1302
+  offset: 227, 334
+  index: -1
+xiangzi_00057
+  rotate: false
+  xy: 1511, 1086
+  size: 394, 293
+  orig: 722, 1302
+  offset: 224, 328
+  index: -1
+xiangzi_00058
+  rotate: false
+  xy: 0, 909
+  size: 395, 299
+  orig: 722, 1302
+  offset: 223, 322
+  index: -1
+xiangzi_00059
+  rotate: false
+  xy: 397, 888
+  size: 382, 304
+  orig: 722, 1302
+  offset: 220, 316
+  index: -1
+xiangzi_00060
+  rotate: true
+  xy: 1725, 1381
+  size: 347, 309
+  orig: 722, 1302
+  offset: 219, 311
+  index: -1
+xiangzi_00061
+  rotate: false
+  xy: 1133, 860
+  size: 355, 315
+  orig: 722, 1302
+  offset: 217, 305
+  index: -1
+xiangzi_00062
+  rotate: false
+  xy: 0, 589
+  size: 361, 318
+  orig: 722, 1302
+  offset: 216, 301
+  index: -1
+xiangzi_00063
+  rotate: false
+  xy: 363, 566
+  size: 363, 320
+  orig: 722, 1302
+  offset: 220, 298
+  index: -1
+xiangzi_00064
+  rotate: false
+  xy: 781, 867
+  size: 350, 308
+  orig: 722, 1302
+  offset: 239, 308
+  index: -1
+xiangzi_00065
+  rotate: false
+  xy: 732, 1735
+  size: 353, 232
+  orig: 722, 1302
+  offset: 243, 380
+  index: -1
+xiangzi_00066
+  rotate: false
+  xy: 1087, 1733
+  size: 357, 234
+  orig: 722, 1302
+  offset: 244, 379
+  index: -1
+xiangzi_00067
+  rotate: false
+  xy: 1446, 1730
+  size: 360, 237
+  orig: 722, 1302
+  offset: 246, 378
+  index: -1
+xiangzi_00068
+  rotate: false
+  xy: 367, 1738
+  size: 363, 229
+  orig: 722, 1302
+  offset: 247, 379
+  index: -1
+xiangzi_00069
+  rotate: false
+  xy: 0, 1743
+  size: 365, 224
+  orig: 722, 1302
+  offset: 247, 381
+  index: -1
+
+guang12.png
+size: 1799,1988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiangzi_00022
+  rotate: false
+  xy: 1206, 0
+  size: 566, 876
+  orig: 722, 1302
+  offset: 65, 131
+  index: -1
+xiangzi_00026
+  rotate: false
+  xy: 622, 967
+  size: 575, 1021
+  orig: 722, 1302
+  offset: 75, 102
+  index: -1
+xiangzi_00028
+  rotate: false
+  xy: 1206, 878
+  size: 593, 1110
+  orig: 722, 1302
+  offset: 76, 84
+  index: -1
+xiangzi_00030
+  rotate: true
+  xy: 0, 186
+  size: 581, 1204
+  orig: 722, 1302
+  offset: 72, 68
+  index: -1
+xiangzi_00031
+  rotate: false
+  xy: 0, 769
+  size: 620, 1219
+  orig: 722, 1302
+  offset: 60, 53
+  index: -1
+
+guang13.png
+size: 1965,1687
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiangzi_00021
+  rotate: false
+  xy: 595, 615
+  size: 514, 495
+  orig: 722, 1302
+  offset: 87, 185
+  index: -1
+xiangzi_00024
+  rotate: true
+  xy: 595, 1112
+  size: 575, 942
+  orig: 722, 1302
+  offset: 68, 104
+  index: -1
+xiangzi_00025
+  rotate: true
+  xy: 1023, 38
+  size: 575, 942
+  orig: 722, 1302
+  offset: 68, 104
+  index: -1
+xiangzi_00027
+  rotate: true
+  xy: 0, 0
+  size: 575, 1021
+  orig: 722, 1302
+  offset: 75, 102
+  index: -1
+xiangzi_00029
+  rotate: false
+  xy: 0, 577
+  size: 593, 1110
+  orig: 722, 1302
+  offset: 76, 84
+  index: -1
+xiangzi_00040
+  rotate: true
+  xy: 1111, 646
+  size: 464, 695
+  orig: 722, 1302
+  offset: 121, 290
+  index: -1
+
+guang14.png
+size: 1983,2013
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiangzi_00023
+  rotate: false
+  xy: 0, 1137
+  size: 566, 876
+  orig: 722, 1302
+  offset: 65, 131
+  index: -1
+xiangzi_00032
+  rotate: true
+  xy: 772, 5
+  size: 421, 763
+  orig: 722, 1302
+  offset: 146, 338
+  index: -1
+xiangzi_00033
+  rotate: true
+  xy: 0, 0
+  size: 421, 770
+  orig: 722, 1302
+  offset: 146, 331
+  index: -1
+xiangzi_00034
+  rotate: false
+  xy: 997, 1312
+  size: 422, 701
+  orig: 722, 1302
+  offset: 142, 329
+  index: -1
+xiangzi_00035
+  rotate: false
+  xy: 568, 1305
+  size: 427, 708
+  orig: 722, 1302
+  offset: 137, 322
+  index: -1
+xiangzi_00036
+  rotate: false
+  xy: 920, 618
+  size: 437, 685
+  orig: 722, 1302
+  offset: 132, 308
+  index: -1
+xiangzi_00037
+  rotate: false
+  xy: 1537, 1321
+  size: 446, 692
+  orig: 722, 1302
+  offset: 127, 301
+  index: -1
+xiangzi_00038
+  rotate: false
+  xy: 463, 428
+  size: 455, 707
+  orig: 722, 1302
+  offset: 122, 295
+  index: -1
+xiangzi_00039
+  rotate: false
+  xy: 0, 423
+  size: 461, 712
+  orig: 722, 1302
+  offset: 120, 290
+  index: -1
+xiangzi_00041
+  rotate: false
+  xy: 1537, 622
+  size: 441, 697
+  orig: 722, 1302
+  offset: 148, 288
+  index: -1
+xiangzi_00042
+  rotate: false
+  xy: 1537, 13
+  size: 441, 607
+  orig: 722, 1302
+  offset: 148, 291
+  index: -1

@@ -1,0 +1,76 @@
+
+zhangfeijineng.png
+size: 1526,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 253, 302
+  size: 281, 210
+  orig: 352, 352
+  offset: 28, 66
+  index: -1
+2
+  rotate: false
+  xy: 536, 295
+  size: 297, 217
+  orig: 352, 352
+  offset: 15, 64
+  index: -1
+3
+  rotate: false
+  xy: 835, 281
+  size: 324, 231
+  orig: 352, 352
+  offset: 2, 59
+  index: -1
+4
+  rotate: false
+  xy: 1161, 269
+  size: 332, 243
+  orig: 352, 352
+  offset: 0, 56
+  index: -1
+5
+  rotate: true
+  xy: 0, 80
+  size: 337, 245
+  orig: 352, 352
+  offset: 0, 58
+  index: -1
+6
+  rotate: false
+  xy: 560, 21
+  size: 318, 258
+  orig: 352, 352
+  offset: 32, 51
+  index: -1
+7
+  rotate: false
+  xy: 880, 4
+  size: 321, 263
+  orig: 352, 352
+  offset: 31, 51
+  index: -1
+8
+  rotate: false
+  xy: 1203, 0
+  size: 323, 267
+  orig: 352, 352
+  offset: 29, 50
+  index: -1
+9
+  rotate: false
+  xy: 247, 39
+  size: 311, 254
+  orig: 352, 352
+  offset: 41, 64
+  index: -1
+j
+  rotate: true
+  xy: 0, 419
+  size: 93, 251
+  orig: 93, 251
+  offset: 0, 0
+  index: -1

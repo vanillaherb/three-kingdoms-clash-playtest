@@ -1,0 +1,90 @@
+
+10011.png
+size: 117,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 52, 85
+  size: 53, 41
+  orig: 55, 42
+  offset: 2, 1
+  index: -1
+10
+  rotate: false
+  xy: 57, 188
+  size: 49, 83
+  orig: 49, 83
+  offset: 0, 0
+  index: -1
+11
+  rotate: false
+  xy: 0, 48
+  size: 50, 83
+  orig: 50, 83
+  offset: 0, 0
+  index: -1
+12
+  rotate: false
+  xy: 84, 19
+  size: 28, 28
+  orig: 29, 28
+  offset: 1, 0
+  index: -1
+13
+  rotate: false
+  xy: 52, 52
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 57, 128
+  size: 59, 58
+  orig: 59, 59
+  offset: 0, 1
+  index: -1
+5
+  rotate: false
+  xy: 0, 0
+  size: 49, 46
+  orig: 49, 47
+  offset: 0, 1
+  index: -1
+6
+  rotate: false
+  xy: 85, 49
+  size: 26, 34
+  orig: 26, 36
+  offset: 0, 2
+  index: -1
+7
+  rotate: true
+  xy: 52, 21
+  size: 29, 30
+  orig: 31, 30
+  offset: 1, 0
+  index: -1
+8
+  rotate: false
+  xy: 108, 240
+  size: 9, 31
+  orig: 11, 34
+  offset: 1, 1
+  index: -1
+9
+  rotate: false
+  xy: 107, 95
+  size: 9, 31
+  orig: 11, 33
+  offset: 1, 1
+  index: -1
+y
+  rotate: true
+  xy: 0, 133
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+100018.png
+size: 460,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm11
+  rotate: true
+  xy: 382, 53
+  size: 50, 34
+  orig: 52, 36
+  offset: 1, 1
+  index: -1
+arm12
+  rotate: true
+  xy: 373, 15
+  size: 36, 43
+  orig: 38, 45
+  offset: 1, 1
+  index: -1
+arm21
+  rotate: true
+  xy: 418, 56
+  size: 49, 37
+  orig: 51, 39
+  offset: 1, 1
+  index: -1
+arm22
+  rotate: false
+  xy: 418, 10
+  size: 30, 44
+  orig: 32, 46
+  offset: 1, 1
+  index: -1
+armor1
+  rotate: true
+  xy: 416, 107
+  size: 57, 44
+  orig: 59, 46
+  offset: 1, 1
+  index: -1
+armor2
+  rotate: false
+  xy: 315, 15
+  size: 56, 44
+  orig: 58, 46
+  offset: 1, 1
+  index: -1
+bianzi
+  rotate: false
+  xy: 315, 61
+  size: 65, 42
+  orig: 65, 44
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 205, 27
+  size: 108, 80
+  orig: 108, 80
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 345, 105
+  size: 59, 69
+  orig: 61, 71
+  offset: 1, 1
+  index: -1
+leg1
+  rotate: true
+  xy: 205, 0
+  size: 25, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+leg2
+  rotate: true
+  xy: 249, 2
+  size: 23, 40
+  orig: 23, 40
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 0, 1
+  size: 203, 163
+  orig: 210, 165
+  offset: 1, 1
+  index: -1
+yz
+  rotate: false
+  xy: 205, 109
+  size: 138, 55
+  orig: 138, 55
+  offset: 0, 0
+  index: -1

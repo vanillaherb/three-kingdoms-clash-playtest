@@ -1,0 +1,153 @@
+
+40011.png
+size: 2033,2004
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhugezha_00001
+  rotate: false
+  xy: 0, 45
+  size: 303, 171
+  orig: 722, 586
+  offset: 180, 84
+  index: -1
+zhugezha_00002
+  rotate: false
+  xy: 1611, 648
+  size: 314, 300
+  orig: 722, 586
+  offset: 177, 81
+  index: -1
+zhugezha_00003
+  rotate: true
+  xy: 538, 580
+  size: 322, 306
+  orig: 722, 586
+  offset: 173, 79
+  index: -1
+zhugezha_00004
+  rotate: false
+  xy: 609, 10
+  size: 488, 499
+  orig: 722, 586
+  offset: 97, 37
+  index: -1
+zhugezha_00005
+  rotate: false
+  xy: 1557, 950
+  size: 476, 500
+  orig: 722, 586
+  offset: 102, 36
+  index: -1
+zhugezha_00006
+  rotate: false
+  xy: 538, 904
+  size: 476, 500
+  orig: 722, 586
+  offset: 102, 36
+  index: -1
+zhugezha_00007
+  rotate: true
+  xy: 1099, 17
+  size: 492, 510
+  orig: 722, 586
+  offset: 95, 36
+  index: -1
+zhugezha_00008
+  rotate: false
+  xy: 1023, 1041
+  size: 532, 528
+  orig: 722, 586
+  offset: 95, 33
+  index: -1
+zhugezha_00009
+  rotate: false
+  xy: 1016, 511
+  size: 532, 528
+  orig: 722, 586
+  offset: 95, 33
+  index: -1
+zhugezha_00010
+  rotate: true
+  xy: 0, 218
+  size: 555, 536
+  orig: 722, 586
+  offset: 90, 29
+  index: -1
+zhugezha_00011
+  rotate: true
+  xy: 0, 775
+  size: 598, 536
+  orig: 722, 586
+  offset: 70, 29
+  index: -1
+zhugezha_00012
+  rotate: true
+  xy: 485, 1406
+  size: 598, 536
+  orig: 722, 586
+  offset: 70, 29
+  index: -1
+zhugezha_00013
+  rotate: true
+  xy: 0, 1375
+  size: 629, 483
+  orig: 722, 586
+  offset: 56, 25
+  index: -1
+zhugezha_00014
+  rotate: false
+  xy: 1023, 1571
+  size: 552, 433
+  orig: 722, 586
+  offset: 124, 84
+  index: -1
+zhugezha_00015
+  rotate: true
+  xy: 1577, 1452
+  size: 552, 433
+  orig: 722, 586
+  offset: 124, 84
+  index: -1
+zhugezha_00016
+  rotate: false
+  xy: 305, 45
+  size: 302, 171
+  orig: 722, 586
+  offset: 181, 84
+  index: -1
+zhugezha_00017
+  rotate: false
+  xy: 1611, 475
+  size: 302, 171
+  orig: 722, 586
+  offset: 181, 84
+  index: -1
+zhugezha_00018
+  rotate: false
+  xy: 1611, 302
+  size: 302, 171
+  orig: 722, 586
+  offset: 181, 84
+  index: -1
+zhugezha_00019
+  rotate: true
+  xy: 846, 600
+  size: 302, 168
+  orig: 722, 586
+  offset: 181, 87
+  index: -1
+zhugezha_00020
+  rotate: true
+  xy: 1611, 0
+  size: 300, 166
+  orig: 722, 586
+  offset: 182, 89
+  index: -1
+zhugezha_00021
+  rotate: true
+  xy: 1779, 0
+  size: 300, 166
+  orig: 722, 586
+  offset: 182, 89
+  index: -1

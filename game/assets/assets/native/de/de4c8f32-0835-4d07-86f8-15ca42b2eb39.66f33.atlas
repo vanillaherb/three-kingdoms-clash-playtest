@@ -1,0 +1,181 @@
+
+shenfentianhuo.png
+size: 1941,1428
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 1119, 619
+  size: 371, 210
+  orig: 557, 557
+  offset: 89, 107
+  index: -1
+10
+  rotate: false
+  xy: 1067, 35
+  size: 180, 114
+  orig: 557, 557
+  offset: 180, 184
+  index: -1
+11
+  rotate: false
+  xy: 786, 3
+  size: 279, 137
+  orig: 557, 557
+  offset: 112, 163
+  index: -1
+12
+  rotate: false
+  xy: 1331, 353
+  size: 329, 307
+  orig: 557, 557
+  offset: 102, 106
+  index: -1
+13
+  rotate: true
+  xy: 1013, 151
+  size: 411, 305
+  orig: 557, 557
+  offset: 82, 138
+  index: -1
+14
+  rotate: true
+  xy: 767, 564
+  size: 426, 350
+  orig: 557, 557
+  offset: 89, 136
+  index: -1
+15
+  rotate: true
+  xy: 383, 964
+  size: 464, 373
+  orig: 557, 557
+  offset: 70, 128
+  index: -1
+16
+  rotate: true
+  xy: 0, 448
+  size: 483, 388
+  orig: 557, 557
+  offset: 62, 123
+  index: -1
+17
+  rotate: true
+  xy: 0, 933
+  size: 495, 381
+  orig: 557, 557
+  offset: 53, 123
+  index: -1
+18
+  rotate: true
+  xy: 405, 85
+  size: 436, 379
+  orig: 557, 557
+  offset: 36, 117
+  index: -1
+19
+  rotate: true
+  xy: 390, 523
+  size: 439, 375
+  orig: 557, 557
+  offset: 34, 107
+  index: -1
+2
+  rotate: true
+  xy: 786, 142
+  size: 420, 225
+  orig: 557, 557
+  offset: 47, 98
+  index: -1
+20
+  rotate: true
+  xy: 0, 2
+  size: 444, 403
+  orig: 557, 557
+  offset: 31, 85
+  index: -1
+21
+  rotate: true
+  xy: 758, 992
+  size: 436, 420
+  orig: 557, 557
+  offset: 30, 68
+  index: -1
+22
+  rotate: false
+  xy: 1404, 1158
+  size: 350, 270
+  orig: 557, 557
+  offset: 106, 120
+  index: -1
+23
+  rotate: true
+  xy: 1682, 487
+  size: 348, 259
+  orig: 557, 557
+  offset: 109, 131
+  index: -1
+24
+  rotate: false
+  xy: 1404, 902
+  size: 349, 254
+  orig: 557, 557
+  offset: 109, 131
+  index: -1
+25
+  rotate: false
+  xy: 1331, 662
+  size: 349, 238
+  orig: 557, 557
+  offset: 109, 131
+  index: -1
+3
+  rotate: true
+  xy: 1180, 1074
+  size: 354, 222
+  orig: 557, 557
+  offset: 108, 99
+  index: -1
+4
+  rotate: true
+  xy: 1320, 0
+  size: 316, 196
+  orig: 557, 557
+  offset: 118, 123
+  index: -1
+5
+  rotate: true
+  xy: 1518, 23
+  size: 293, 193
+  orig: 557, 557
+  offset: 128, 134
+  index: -1
+6
+  rotate: true
+  xy: 1756, 1113
+  size: 315, 173
+  orig: 557, 557
+  offset: 107, 143
+  index: -1
+7
+  rotate: true
+  xy: 1713, 27
+  size: 289, 172
+  orig: 557, 557
+  offset: 117, 153
+  index: -1
+8
+  rotate: true
+  xy: 1755, 837
+  size: 274, 173
+  orig: 557, 557
+  offset: 125, 153
+  index: -1
+9
+  rotate: false
+  xy: 1662, 318
+  size: 244, 167
+  orig: 557, 557
+  offset: 141, 158
+  index: -1
