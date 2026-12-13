@@ -1,4 +1,4 @@
-﻿/* Standalone web-playtest host & ad simulator for static HTTPS preview (never included in game builds). */
+/* Standalone web-playtest host & ad simulator for static HTTPS preview (never included in game builds). */
 (function (root) {
   'use strict';
   if (root.__adSimulator) return;
@@ -9,7 +9,7 @@
   var browserBody = root.Document && Object.getOwnPropertyDescriptor(root.Document.prototype, 'body');
 
   var PLACEMENT_LABELS = {
-    'ad7714649462065170452': 'Rewarded Ad 1 (战斗/复活激励)',
+    'ad7714649462065170452': 'In-Battle Potion / Revive Ad (局内道具/复活激励)',
     'ad7714645761077594133': 'Rewarded Ad 2 (抽卡/装备激励)',
     'ad7714644655698921492': 'Gold / Gift Reward (金币/礼包激励)'
   };
